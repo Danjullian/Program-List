@@ -1,0 +1,64 @@
+.institution-card {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: 8px;
+  background-color: #f9fafb;
+  transition: all 0.2s;
+}
+
+.institution-card:hover {
+  background-color: #f3f4f6;
+  transform: translateX(4px);
+}
+
+.institution-card-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.institution-card-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex: 1;
+}
+
+.institution-card-info {
+  flex: 1;
+}
+
+.institution-card-name {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin-bottom: 0.25rem;
+}
+
+.institution-card-subtitle {
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.institution-card-programs {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.programs-count {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+.programs-total {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
